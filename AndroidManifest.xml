@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="id.pontrennurulhidayah.kitabsantri"
+    android:versionCode="32"
+    android:versionName="1.2.8">
+    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
+    <application android:allowBackup="true" android:extractNativeLibs="true"
+        android:icon="@drawable/ic_launcher" android:label="Kitab Santri"
+        android:theme="@style/Theme.KitabSantri" android:usesCleartextTraffic="true">
+        <activity android:exported="true" android:launchMode="singleTask"
+            android:name="id.pontrennurulhidayah.kitabsantri.MainActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="false" android:name="id.pontrennurulhidayah.kitabsantri.UpdateReceiver"/>
+        <receiver android:exported="false" android:name="id.pontrennurulhidayah.kitabsantri.AzanReceiver"/>
+        <receiver android:exported="true" android:name="id.pontrennurulhidayah.kitabsantri.BootReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+    </application>
+</manifest>

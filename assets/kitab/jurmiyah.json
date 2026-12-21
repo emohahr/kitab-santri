@@ -1,0 +1,690 @@
+{
+  "butir": [
+    {
+      "nomor": 1,
+      "arab": "الْكَلَامُ: هُوَ اللَّفْظُ الْمُرَكَّبُ الْمُفِيدُ بِالْوَضْعِ",
+      "latin": "",
+      "arti": "Kalam adalah lafadz yang tersusun yang berfaedah dengan bahasa Arab.",
+      "subjudul": "Bab Kalam"
+    },
+    {
+      "nomor": 2,
+      "arab": "وَأَقْسَامُهُ ثَلَاثَةٌ: اسْمٌ وَفِعْلٌ وَحَرْفٌ جَاءَ لِمَعْنًى",
+      "latin": "",
+      "arti": "Kalam terdiri menjadi 3 (tiga) yaitu isim (kata benda), fi'il (kata kerja) dan huruf yang bermakna.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 3,
+      "arab": "فَالِاسْمُ يُعْرَفُ: بِالْخَفْضِ وَالتَّنْوِينِ وَدُخُولِ الْأَلِفِ وَاللَّامِ وَحُرُوفِ الْخَفْضِ وَهِيَ: مِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي، وَرُبَّ، وَالْبَاءُ، وَالْكَافُ، وَاللَّامُ، وَحُرُوفِ الْقَسَمِ وَهِيَ: الْوَاوُ، وَالْبَاءُ، وَالتَّاءُ",
+      "latin": "",
+      "arti": "Isim (kata benda) dapat diketahui dengan jar, tanwin, alif lam (al). Huruf jer adalah مِنْ (dari), إِلَى (ke), عَنْ (dari), عَلَى (di atas), فِي (di), رُبَّ (jarang), بِ (dengan), كَ (seperti), لِ (untuk). Isim dapat dikenali juga dengan huruf qasam (sumpah) yaitu waw, ba dan ta.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 4,
+      "arab": "وَالْفِعْلُ يُعْرَفُ بِقَدْ، وَالسِّينِ، وَسَوْفَ، وَتَاءِ التَّأْنِيثِ السَّاكِنَةِ",
+      "latin": "",
+      "arti": "Fi'il (kata kerja) dapat diketahui dengan قَدْ (sungguh/terkadang), سَ (akan), سَوْفَ (akan), تَاءِ التَّأْنِيثِ السَّاكِنَةِ (ta ta'nits yang mati).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 5,
+      "arab": "وَالْحَرْفُ مَا لَا يَصْلُحُ مَعَهُ دَلِيلُ الِاسْمِ وَلَا دَلِيلُ الْفِعْلِ",
+      "latin": "",
+      "arti": "Huruf adalah kata yang tidak ada tanda isim dan fi'il.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 6,
+      "arab": "الْإِعْرَابُ هُوَ تَغْيِيرُ أَوَاخِرِ الْكَلِمِ، لِاخْتِلَافِ الْعَوَامِلِ الدَّاخِلَةِ عَلَيْهَا لَفْظًا أَوْ تَقْدِيرًا",
+      "latin": "",
+      "arti": "I'rab adalah perubahan akhir kalimat karena perbedaan amil yang masuk padanya, baik perubahan secara jelas (lafdzi) atau dikira-kira.",
+      "subjudul": "Bab I'rab"
+    },
+    {
+      "nomor": 7,
+      "arab": "وَأَقْسَامُهُ أَرْبَعَةٌ: رَفْعٌ، وَنَصْبٌ، وَخَفْضٌ، وَجَزْمٌ",
+      "latin": "",
+      "arti": "Pembagian I'rab ada empat: rafa', nashab, jer (khafadh), jazm.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 8,
+      "arab": "فَلِلْأَسْمَاءِ مِنْ ذَلِكَ الرَّفْعُ، وَالنَّصْبُ، وَالْخَفْضُ، وَلَا جَزْمَ فِيهَا",
+      "latin": "",
+      "arti": "Untuk kalimat Isim adalah rafa', nashab dan jer (khafadh), dan tidak ada jazem dalam kalimat isim.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 9,
+      "arab": "وَلِلْأَفْعَالِ مِنْ ذَلِكَ: الرَّفْعُ، وَالنَّصْبُ، وَالْجَزْمُ، وَلَا خَفْضَ فِيهَا",
+      "latin": "",
+      "arti": "Untuk kalimat fi'il adalah rafa', nashab dan jazm, dan tidak ada jer (khafadh) dalam kalimat fi'il.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 10,
+      "arab": "لِلرَّفْعِ أَرْبَعُ عَلَامَاتٍ: الضَّمَّةُ، وَالْوَاوُ، وَالْأَلِفُ، وَالنُّونُ",
+      "latin": "",
+      "arti": "I'rab rafa' mempunyai empat tanda: harkat dhammah, huruf wawu, huruf alif, huruf nun.",
+      "subjudul": "Bab Ma'rifati Alamatil I'rob"
+    },
+    {
+      "nomor": 11,
+      "arab": "فَأَمَّا الضَّمَّةُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي أَرْبَعَةِ مَوَاضِعَ فِي الِاسْمِ الْمُفْرَدِ وَجَمْعِ التَّكْسِيرِ وَجَمْعِ الْمُؤَنَّثِ السَّالِمِ وَالْفِعْلِ الْمُضَارِعِ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ",
+      "latin": "",
+      "arti": "Harkat dhammah menjadi tanda i'rab rafa' di empat tempat: isim mufrad, jamak taksir, jamak mu'annats salim, dan fi'il mudhari' yang akhirnya tidak bertemu sesuatu.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 12,
+      "arab": "وَأَمَّا الْوَاوُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي مَوْضِعَيْنِ: فِي جَمْعِ الْمُذَكَّرِ السَّالِمِ وَفِي الْأَسْمَاءِ الْخَمْسَةِ، وَهِيَ: أَبُوكَ وَأَخُوكَ وَحَمُوكَ وَفُوكَ وَذُو مَالٍ",
+      "latin": "",
+      "arti": "Huruf wawu menjadi tanda i'rab rafa' di dua tempat: jamak mudzakkar salim dan asma'ul khamsah, yaitu: أَبُوكَ وَأَخُوكَ وَحَمُوكَ وَفُوكَ وَذُو مَالٍ.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 13,
+      "arab": "وَأَمَّا الْأَلِفُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي تَثْنِيَةِ الْأَسْمَاءِ خَاصَّةً",
+      "latin": "",
+      "arti": "Huruf alif menjadi tanda i'rab rafa' khusus pada isim tasniyah (kata benda yang menunjukkan arti dua).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 14,
+      "arab": "وَأَمَّا النُّونُ فَتَكُونُ عَلَامَةً لِلرَّفْعِ فِي الْفِعْلِ الْمُضَارِعِ إِذَا اتَّصَلَ بِهِ ضَمِيرُ تَثْنِيَةٍ أَوْ ضَمِيرُ جَمْعٍ أَوْ ضَمِيرُ الْمُؤَنَّثَةِ الْمُخَاطَبَةِ",
+      "latin": "",
+      "arti": "Huruf nun menjadi tanda i'rab rafa' pada fi'il mudhari' yang akhirnya bertemu dengan dhamir tasniyah, dhamir jamak, atau dhamir mu'annats mukhatabah.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 15,
+      "arab": "وَلِلنَّصْبِ خَمْسُ عَلَامَاتٍ: الْفَتْحَةُ وَالْأَلِفُ وَالْكَسْرَةُ وَالْيَاءُ وَحَذْفُ النُّونِ",
+      "latin": "",
+      "arti": "I'rab nashab mempunyai lima tanda yaitu harkat fathah, huruf alif, harkat kasrah, huruf ya', membuang huruf nun.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 16,
+      "arab": "فَأَمَّا الْفَتْحَةُ فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ، وَجَمْعِ التَّكْسِيرِ، وَالْفِعْلِ الْمُضَارِعِ إِذَا دَخَلَ عَلَيْهِ نَاصِبٌ وَلَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ",
+      "latin": "",
+      "arti": "Harkat fathah menjadi tanda i'rab nashab dalam 3 tempat yaitu isim mufrad, jamak taksir, dan fi'il mudhari' yang kemasukan amil nashab dan akhirnya tidak bertemu sesuatu.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 17,
+      "arab": "وَأَمَّا الْأَلِفُ: فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي الْأَسْمَاءِ الْخَمْسَةِ نَحْوُ: «رَأَيْتُ أَبَاكَ وَأَخَاكَ» وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Huruf alif menjadi alamat nashab dalam asma'ul khamsah. Contoh: رَأَيْتُ أَبَاكَ وَأَخَاكَ.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 18,
+      "arab": "وَأَمَّا الْكَسْرَةُ: فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي جَمْعِ الْمُؤَنَّثِ السَّالِمِ",
+      "latin": "",
+      "arti": "Harkat kasrah menjadi tanda i'rab nashab dalam isim jamak muannats salim.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 19,
+      "arab": "وَأَمَّا الْيَاءُ: فَتَكُونُ عَلَامَةً لِلنَّصْبِ فِي التَّثْنِيَةِ وَالْجَمْعِ",
+      "latin": "",
+      "arti": "Huruf ya' menjadi tanda i'rab nashab dalam isim tasniyah dan jamak mudzakkar salim.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 20,
+      "arab": "وَأَمَّا حَذْفُ النُّونِ فَيَكُونُ عَلَامَةً لِلنَّصْبِ فِي الْأَفْعَالِ الْخَمْسَةِ الَّتِي رَفْعُهَا بِثَبَاتِ النُّونِ",
+      "latin": "",
+      "arti": "Membuang huruf nun menjadi tanda i'rab nashab dalam af'alul khamsah yang rafa'-nya memakai nun.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 21,
+      "arab": "وَلِلْخَفْضِ ثَلَاثُ عَلَامَاتٍ: الْكَسْرَةُ، وَالْيَاءُ، وَالْفَتْحَةُ",
+      "latin": "",
+      "arti": "Tanda I'rab jer/jar (khafadh) ada 3 yaitu harkat kasrah, huruf ya', harkat fathah.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 22,
+      "arab": "فَأَمَّا الْكَسْرَةُ: فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الِاسْمِ الْمُفْرَدِ الْمُنْصَرِفِ، وَجَمْعِ التَّكْسِيرِ الْمُنْصَرِفِ، وَفِي جَمْعِ الْمُؤَنَّثِ السَّالِمِ",
+      "latin": "",
+      "arti": "Harkat kasrah menjadi tanda i'rab jar dalam 3 tempat yaitu isim mufrad munsharif, jamak taksir munsharif, dan jamak mu'annats salim.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 23,
+      "arab": "وَأَمَّا الْيَاءُ: فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي ثَلَاثَةِ مَوَاضِعَ: فِي الْأَسْمَاءِ الْخَمْسَةِ، وَفِي التَّثْنِيَةِ، وَالْجَمْعِ",
+      "latin": "",
+      "arti": "Huruf ya' menjadi tanda i'rab jar dalam 3 tempat: asma'ul khamsah, isim tasniyah, jamak mudzakkar salim.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 24,
+      "arab": "وَأَمَّا الْفَتْحَةُ: فَتَكُونُ عَلَامَةً لِلْخَفْضِ فِي الِاسْمِ الَّذِي لَا يَنْصَرِفُ",
+      "latin": "",
+      "arti": "Harkat fathah menjadi tanda i'rab jar dalam isim yang tidak munsharif.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 25,
+      "arab": "وَلِلْجَزْمِ عَلَامَتَانِ: السُّكُونُ، وَالْحَذْفُ",
+      "latin": "",
+      "arti": "I'rab jazam mempunyai 2 tanda yaitu sukun dan membuang (hadzf).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 26,
+      "arab": "فَأَمَّا السُّكُونُ فَيَكُونُ عَلَامَةً لِلْجَزْمِ فِي الْفِعْلِ الْمُضَارِعِ الصَّحِيحِ الْآخِرِ",
+      "latin": "",
+      "arti": "Sukun menjadi tanda i'rab jazam pada fi'il mudhari' yang sahih akhir.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 27,
+      "arab": "وَأَمَّا الْحَذْفُ فَيَكُونُ عَلَامَةً لِلْجَزْمِ فِي الْفِعْلِ الْمُضَارِعِ الْمُعْتَلِّ الْآخِرِ، وَفِي الْأَفْعَالِ الْخَمْسَةِ الَّتِي رَفْعُهَا بِثَبَاتِ النُّونِ",
+      "latin": "",
+      "arti": "Membuang huruf (al-hadzfu) menjadi alamat i'rab jazm dalam fi'il mudhari' yang mu'tal akhir dan dalam af'alul khamsah yang rafa'-nya dengan tetapnya nun.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 28,
+      "arab": "الْمُعْرَبَاتُ قِسْمَانِ: قِسْمٌ يُعْرَبُ بِالْحَرَكَاتِ، وَقِسْمٌ يُعْرَبُ بِالْحُرُوفِ",
+      "latin": "",
+      "arti": "Kata yang di-i'rab itu ada dua: (1) kata yang di-i'rab dengan harakat (baris), (2) kata yang di-i'rab dengan huruf.",
+      "subjudul": "Faslun (Pasal): Kata yang di-Irab"
+    },
+    {
+      "nomor": 29,
+      "arab": "فَالَّذِي يُعْرَبُ بِالْحَرَكَاتِ أَرْبَعَةُ أَنْوَاعٍ: الِاسْمُ الْمُفْرَدُ، وَجَمْعُ التَّكْسِيرِ، وَجَمْعُ الْمُؤَنَّثِ السَّالِمِ، وَالْفِعْلُ الْمُضَارِعُ الَّذِي لَمْ يَتَّصِلْ بِآخِرِهِ شَيْءٌ",
+      "latin": "",
+      "arti": "Kata yang di-i'rab dengan baris itu ada empat macam: (1) Isim Mufrad, (2) Jamak Taksir, (3) Jamak Muannats Salim, (4) Fi'il Mudhari' yang tidak tersambung dengan akhirnya sesuatu.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 30,
+      "arab": "وَكُلُّهَا تُرْفَعُ بِالضَّمَّةِ وَتُنْصَبُ بِالْفَتْحَةِ، وَتُخْفَضُ بِالْكَسْرَةِ، وَتُجْزَمُ بِالسُّكُونِ. وَخَرَجَ عَنْ ذَلِكَ ثَلَاثَةُ أَشْيَاءَ: جَمْعُ الْمُؤَنَّثِ السَّالِمِ يُنْصَبُ بِالْكَسْرَةِ، وَالِاسْمُ الَّذِي لَا يَنْصَرِفُ يُخْفَضُ بِالْفَتْحَةِ، وَالْفِعْلُ الْمُضَارِعُ الْمُعْتَلُّ الْآخِرِ يُجْزَمُ بِحَذْفِ آخِرِهِ",
+      "latin": "",
+      "arti": "Semua kata itu di-rafa'-kan dengan dhammah, di-nashab-kan dengan fathah, dan di-jazm-kan dengan sukun, kecuali untuk tiga kondisi: (1) jamak muannats salim di-nashab-kan dengan kasrah, (2) isim ghairu munsharif di-khafadh-kan dengan fathah, (3) fi'il mudhari' mu'tal di-jazm-kan dengan membuang akhirnya.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 31,
+      "arab": "وَالَّذِي يُعْرَبُ بِالْحُرُوفِ أَرْبَعَةُ أَنْوَاعٍ: التَّثْنِيَةُ وَجَمْعُ الْمُذَكَّرِ السَّالِمُ، وَالْأَسْمَاءُ الْخَمْسَةُ، وَالْأَفْعَالُ الْخَمْسَةُ، وَهِيَ: يَفْعَلَانِ، وَتَفْعَلَانِ، وَيَفْعَلُونَ، وَتَفْعَلُونَ، وَتَفْعَلِينَ",
+      "latin": "",
+      "arti": "Kata yang di-i'rab dengan huruf itu ada empat macam: (1) Isim Tatsniyah, (2) Jamak Mudzakkar Salim, (3) Isim-isim yang lima, (4) Fi'il-fi'il yang lima, yaitu: يَفْعَلَانِ، تَفْعَلَانِ، يَفْعَلُونَ، تَفْعَلُونَ، تَفْعَلِينَ.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 32,
+      "arab": "فَأَمَّا التَّثْنِيَةُ فَتُرْفَعُ بِالْأَلِفِ وَتُنْصَبُ وَتُخْفَضُ بِالْيَاءِ",
+      "latin": "",
+      "arti": "Isim tatsniyah: di-rafa'-kan dengan huruf alif, di-nashab-kan dengan huruf ya dan di-khafadh-kan dengan huruf ya.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 33,
+      "arab": "وَأَمَّا جَمْعُ الْمُذَكَّرِ السَّالِمُ فَيُرْفَعُ بِالْوَاوِ وَيُنْصَبُ وَيُخْفَضُ بِالْيَاءِ",
+      "latin": "",
+      "arti": "Jamak mudzakkar salim: di-rafa'-kan dengan huruf waw, di-nashab-kan dengan huruf ya dan di-khafadh-kan dengan huruf ya.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 34,
+      "arab": "أَمَّا الْأَسْمَاءُ الْخَمْسَةُ فَتُرْفَعُ بِالْوَاوِ وَتُنْصَبُ بِالْأَلِفِ، وَتُخْفَضُ بِالْيَاءِ",
+      "latin": "",
+      "arti": "Isim-isim yang lima: di-rafa'-kan dengan huruf waw, di-nashab-kan dengan huruf alif, dan di-khafadh-kan dengan huruf ya.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 35,
+      "arab": "وَأَمَّا الْأَفْعَالُ الْخَمْسَةُ فَتُرْفَعُ بِالنُّونِ وَتُنْصَبُ وَتُجْزَمُ بِحَذْفِهَا",
+      "latin": "",
+      "arti": "Fi'il-fi'il yang lima: di-rafa'-kan dengan huruf nun, di-nashab-kan serta di-jazm-kan dengan membuang huruf nun.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 36,
+      "arab": "الْأَفْعَالُ ثَلَاثَةٌ: مَاضٍ، وَمُضَارِعٌ، وَأَمْرٌ، نَحْوُ: ضَرَبَ، وَيَضْرِبُ، وَاضْرِبْ",
+      "latin": "",
+      "arti": "Fi'il itu ada tiga: madhi, mudhari' dan amar, seperti: ضَرَبَ (telah memukul), يَضْرِبُ (sedang/akan memukul), اِضْرِبْ (pukullah).",
+      "subjudul": "Bab Af'al (Fi'il-Fi'il)"
+    },
+    {
+      "nomor": 37,
+      "arab": "فَالْمَاضِي: مَفْتُوحُ الْآخِرِ أَبَدًا. وَالْأَمْرُ: مَجْزُومٌ أَبَدًا",
+      "latin": "",
+      "arti": "Fi'il madhi difathah huruf akhirnya selama-lamanya, fi'il amr dijazmkan selama-lamanya.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 38,
+      "arab": "وَالْمُضَارِعُ: مَا كَانَ فِي أَوَّلِهِ إِحْدَى الزَّوَائِدِ الْأَرْبَعِ الَّتِي يَجْمَعُهَا قَوْلُكَ: «أَنَيْتُ»",
+      "latin": "",
+      "arti": "Mudhari' adalah fi'il yang di awalnya ada salah satu empat huruf tambahan, yang terkumpul dalam ucapanmu: \"anaitu\" (hamzah, nun, ya', ta').",
+      "subjudul": ""
+    },
+    {
+      "nomor": 39,
+      "arab": "وَهُوَ مَرْفُوعٌ أَبَدًا، حَتَّى يَدْخُلَ عَلَيْهِ نَاصِبٌ أَوْ جَازِمٌ",
+      "latin": "",
+      "arti": "Mudhari' di baca rafa' selamanya, sampai kemasukan (amil) yang menashabkan atau yang menjazmkan.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 40,
+      "arab": "فَالنَّوَاصِبُ عَشَرَةٌ، وَهِيَ: أَنْ، وَلَنْ، وَإِذَنْ، وَكَيْ، وَلَامُ كَيْ، وَلَامُ الْجُحُودِ، وَحَتَّى، وَالْجَوَابُ بِالْفَاءِ وَالْوَاوِ، وَأَوْ",
+      "latin": "",
+      "arti": "Yang menashabkan ada sepuluh yaitu: an, lan, idzan, kai, lam kai, lam juhud, hatta, jawab dengan fa' wawu dan au.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 41,
+      "arab": "وَالْجَوَازِمُ ثَمَانِيَةَ عَشَرَ، وَهِيَ: لَمْ، لَمَّا، أَلَمْ، أَلَمَّا، وَلَامُ الْأَمْرِ وَالدُّعَاءِ، وَلَا فِي النَّهْيِ وَالدُّعَاءِ، وَإِنْ، وَمَا، وَمَنْ، وَمَهْمَا، وَإِذْمَا، وَأَيُّ، وَمَتَى، وَأَيَّانَ، وَأَيْنَ، وَأَنَّى، وَحَيْثُمَا، وَكَيْفَمَا، وَإِذَا فِي الشِّعْرِ خَاصَّةً",
+      "latin": "",
+      "arti": "Amil yang menjazmkan ada delapan belas yaitu: lam, lamma, alam, alamma, lam amr dan doa, la dalam nahi dan doa, in, ma, man, mahma, idzma, ayyu, mata, ayyana, aina, anna, haitsuma, kaifama, idzan khusus dalam syi'ir.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 42,
+      "arab": "الْمَرْفُوعَاتُ سَبْعَةٌ، وَهِيَ: الْفَاعِلُ، وَالْمَفْعُولُ الَّذِي لَمْ يُسَمَّ فَاعِلُهُ، وَالْمُبْتَدَأُ وَخَبَرُهُ، وَاسْمُ كَانَ وَأَخَوَاتُهَا، وَخَبَرُ إِنَّ وَأَخَوَاتُهَا، وَالتَّابِعُ لِلْمَرْفُوعِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ",
+      "latin": "",
+      "arti": "Isim-isim yang dibaca rafa' itu ada tujuh: fail, maf'ul yang tidak disebut failnya (naibul fail), mubtada' dan khobarnya, isimnya kaana dan saudara-saudaranya, khobarnya inna dan saudara-saudaranya, dan kalimat isim yang mengikuti pada isim yang dibaca rafa', yaitu ada empat: na'at, taukid, athof, badal.",
+      "subjudul": "Bab Isim-Isim yang Dibaca Rafa'"
+    },
+    {
+      "nomor": 43,
+      "arab": "الْفَاعِلُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْمَذْكُورُ قَبْلَهُ فِعْلُهُ، وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ وَمُضْمَرٌ",
+      "latin": "",
+      "arti": "Fail ialah isim yang dirafa'kan yang didahulukan oleh fi'ilnya. Dan fail itu dibagi menjadi dua bagian yaitu isim dhahir dan isim dhamir.",
+      "subjudul": "Bab Fail"
+    },
+    {
+      "nomor": 44,
+      "arab": "فَالظَّاهِرُ نَحْوُ قَوْلِكَ: قَامَ زَيْدٌ، وَيَقُومُ زَيْدٌ، وَقَامَ الزَّيْدَانِ، وَيَقُومُ الزَّيْدَانِ، وَقَامَ الزَّيْدُونَ، وَيَقُومُ الزَّيْدُونَ، وَقَامَ الرِّجَالُ، وَيَقُومُ الرِّجَالُ، وَقَامَتْ هِنْدُ، وَتَقُومُ هِنْدُ، وَقَامَتِ الْهِنْدَانِ، وَتَقُومُ الْهِنْدَانِ، وَقَامَتِ الْهِنْدَاتُ، وَتَقُومُ الْهِنْدَاتُ، وَقَامَتِ الْهُنُودُ، وَتَقُومُ الْهُنُودُ، وَقَامَ أَخُوكَ، وَيَقُومُ أَخُوكَ، وَقَامَ غُلَامِي، وَيَقُومُ غُلَامِي، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Adapun fail isim dhohir itu seperti ucapanmu: قَامَ زَيْدٌ (Zaid telah berdiri), وَيَقُومُ زَيْدٌ (Zaid akan berdiri), وَقَامَ الزَّيْدَانِ (dua Zaid telah berdiri), وَيَقُومُ الزَّيْدَانِ (dua Zaid akan berdiri), وَقَامَ الزَّيْدُونَ (beberapa Zaid telah berdiri), وَيَقُومُ الزَّيْدُونَ (beberapa Zaid akan berdiri), وَقَامَ الرِّجَالُ (beberapa laki-laki telah berdiri), وَيَقُومُ الرِّجَالُ (beberapa laki-laki akan berdiri), وَقَامَتْ هِنْدُ (Hindun telah berdiri), وَتَقُومُ هِنْدُ (Hindun akan berdiri), وَقَامَتِ الْهِنْدَانِ (dua Hindun telah berdiri), وَتَقُومُ الْهِنْدَانِ (dua Hindun akan berdiri), وَقَامَتِ الْهِنْدَاتُ (beberapa Hindun telah berdiri), وَتَقُومُ الْهِنْدَاتُ (beberapa Hindun akan berdiri), وَقَامَتِ الْهُنُودُ (beberapa Hindun telah berdiri), وَتَقُومُ الْهُنُودُ (beberapa Hindun akan berdiri), وَقَامَ أَخُوكَ (saudaramu telah berdiri), وَيَقُومُ أَخُوكَ (saudaramu akan berdiri), وَقَامَ غُلَامِي (temanku telah berdiri), وَيَقُومُ غُلَامِي (temanku akan berdiri), dan lafadz-lafadz yang menyerupai lafadz tersebut.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 45,
+      "arab": "وَالْمُضْمَرُ اثْنَا عَشَرَ، نَحْوُ قَوْلِكَ: ضَرَبْتُ، وَضَرَبْنَا، وَضَرَبْتَ، وَضَرَبْتِ، وَضَرَبْتُمَا، وَضَرَبْتُمْ، وَضَرَبْتُنَّ، وَضَرَبَ، وَضَرَبَتْ، وَضَرَبَا، وَضَرَبُوا، وَضَرَبْنَ",
+      "latin": "",
+      "arti": "Dan fail isim dhomir itu ada dua belas, seperti ucapanmu: ضَرَبْتُ (aku telah memukul), ضَرَبْنَا (kita telah memukul), ضَرَبْتَ (kamu laki-laki telah memukul), ضَرَبْتِ (kamu perempuan telah memukul), ضَرَبْتُمَا (kamu berdua telah memukul), ضَرَبْتُمْ (kamu laki-laki semua telah memukul), ضَرَبْتُنَّ (kamu wanita semua telah memukul), ضَرَبَ (seorang laki-laki telah memukul), ضَرَبَتْ (seorang wanita telah memukul), ضَرَبَا (dua orang laki-laki telah memukul), ضَرَبُوا (laki-laki banyak telah memukul), ضَرَبْنَ (perempuan banyak telah memukul).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 46,
+      "arab": "وَهُوَ الِاسْمُ الْمَرْفُوعُ الَّذِي لَمْ يُذْكَرْ مَعَهُ فَاعِلُهُ",
+      "latin": "",
+      "arti": "Maf'ul yang tidak disebut failnya (naibul fail) ialah isim yang dibaca rafa' yang tidak disebut bersama failnya.",
+      "subjudul": "Bab Maf'ul yang Tidak Disebut Failnya"
+    },
+    {
+      "nomor": 47,
+      "arab": "فَإِنْ كَانَ الْفِعْلُ مَاضِيًا ضُمَّ أَوَّلُهُ وَكُسِرَ مَا قَبْلَ آخِرِهِ",
+      "latin": "",
+      "arti": "Apabila fi'ilnya fi'il madhi, maka huruf awalnya didhammah dan huruf sebelum akhir dikasrah.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 48,
+      "arab": "وَإِنْ كَانَ مُضَارِعًا ضُمَّ أَوَّلُهُ وَفُتِحَ مَا قَبْلَ آخِرِهِ",
+      "latin": "",
+      "arti": "Dan apabila fi'ilnya fi'il mudhari', maka huruf awalnya didhammah dan huruf sebelum akhir difathah.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 49,
+      "arab": "وَهُوَ عَلَى قِسْمَيْنِ: ظَاهِرٌ، وَمُضْمَرٌ، فَالظَّاهِرُ نَحْوُ قَوْلِكَ: ضُرِبَ زَيْدٌ، وَيُضْرَبُ زَيْدٌ، وَأُكْرِمَ عَمْرٌو، وَيُكْرَمُ عَمْرٌو",
+      "latin": "",
+      "arti": "Naibul fail itu dibagi menjadi dua bagian: naibul fail isim dhohir dan naibul fail isim dhomir. Adapun yang isim dhohir itu seperti ucapanmu: ضُرِبَ زَيْدٌ, يُضْرَبُ زَيْدٌ, أُكْرِمَ عَمْرٌو, يُكْرَمُ عَمْرٌو.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 50,
+      "arab": "وَالْمُضْمَرُ اثْنَا عَشَرَ، نَحْوُ قَوْلِكَ: ضُرِبْتُ، وَضُرِبْنَا، وَضُرِبْتَ، وَضُرِبْتِ، وَضُرِبْتُمَا، وَضُرِبْتُمْ، وَضُرِبْتُنَّ، وَضُرِبَ، وَضُرِبَتْ، وَضُرِبَا، وَضُرِبُوا، وَضُرِبْنَ",
+      "latin": "",
+      "arti": "Adapun yang isim dhomir itu dibagi menjadi dua belas, seperti ucapanmu: ضُرِبْتُ (saya sudah dipukul), ضُرِبْنَا (kita sudah dipukul), ضُرِبْتَ (kamu laki-laki sudah dipukul), ضُرِبْتِ (kamu perempuan sudah dipukul), ضُرِبْتُمَا (kamu berdua sudah dipukul), ضُرِبْتُمْ (kamu semua laki-laki sudah dipukul), ضُرِبْتُنَّ (kamu perempuan semua sudah dipukul), ضُرِبَ (seorang laki-laki sudah dipukul), ضُرِبَتْ (seorang perempuan sudah dipukul), ضُرِبَا (dua orang laki-laki sudah dipukul), ضُرِبُوا (laki-laki banyak sudah dipukul), ضُرِبْنَ (perempuan banyak sudah dipukul).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 51,
+      "arab": "الْمُبْتَدَأُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْعَارِي عَنِ الْعَوَامِلِ اللَّفْظِيَّةِ",
+      "latin": "",
+      "arti": "Mubtada adalah isim yang dibaca rafa' yang sunyi dari amil lafdzi (tanpa kemasukan amil).",
+      "subjudul": "Bab Mubtada' dan Khobar"
+    },
+    {
+      "nomor": 52,
+      "arab": "وَالْخَبَرُ: هُوَ الِاسْمُ الْمَرْفُوعُ الْمُسْنَدُ إِلَيْهِ، نَحْوُ قَوْلِكَ: زَيْدٌ قَائِمٌ، وَالزَّيْدَانِ قَائِمَانِ، وَالزَّيْدُونَ قَائِمُونَ",
+      "latin": "",
+      "arti": "Adapun khobar ialah isim yang dibaca rafa' yang disandarkan pada mubtada', seperti ucapanmu: زَيْدٌ قَائِمٌ (Zaid itu berdiri), الزَّيْدَانِ قَائِمَانِ (dua Zaid itu berdiri), الزَّيْدُونَ قَائِمُونَ (Zaid banyak berdiri semua).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 53,
+      "arab": "وَالْمُبْتَدَأُ قِسْمَانِ: ظَاهِرٌ وَمُضْمَرٌ، فَالظَّاهِرُ مَا تَقَدَّمَ ذِكْرُهُ، وَالْمُضْمَرُ اثْنَا عَشَرَ، وَهِيَ: أَنَا، وَنَحْنُ، وَأَنْتَ، وَأَنْتِ، وَأَنْتُمَا، وَأَنْتُمْ، وَأَنْتُنَّ، وَهُوَ، وَهِيَ، وَهُمَا، وَهُمْ، وَهُنَّ، نَحْوُ قَوْلِكَ: أَنَا قَائِمٌ، وَنَحْنُ قَائِمُونَ، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Mubtada dibagi menjadi dua bagian: mubtada isim dhohir dan mubtada isim dhomir. Adapun mubtada isim dhohir itu suatu yang disebutkan terdahulu. Adapun mubtada isim dhomir itu ada dua belas macam, yaitu: أَنَا (saya), نَحْنُ (kita/kami), أَنْتَ (kamu laki-laki), أَنْتِ (kamu perempuan), أَنْتُمَا (kamu berdua), أَنْتُمْ (kamu laki-laki banyak), أَنْتُنَّ (kamu perempuan banyak), هُوَ (dia laki-laki), هِيَ (dia perempuan), هُمَا (mereka berdua), هُمْ (mereka laki-laki), هُنَّ (mereka perempuan), seperti ucapanmu: أَنَا قَائِمٌ (saya berdiri), نَحْنُ قَائِمُونَ (kita/kami berdiri semua), dan lafadz-lafadz yang menyerupai lafadz tersebut.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 54,
+      "arab": "وَالْخَبَرُ قِسْمَانِ: مُفْرَدٌ، وَغَيْرُ مُفْرَدٍ، فَالْمُفْرَدُ نَحْوُ قَوْلِكَ: زَيْدٌ قَائِمٌ، وَغَيْرُ الْمُفْرَدِ أَرْبَعَةُ أَقْسَامٍ: الْجَارُّ وَالْمَجْرُورُ، وَالظَّرْفُ، وَالْفِعْلُ مَعَ فَاعِلِهِ، وَالْمُبْتَدَأُ مَعَ خَبَرِهِ، نَحْوُ قَوْلِكَ: زَيْدٌ فِي الدَّارِ، وَزَيْدٌ عِنْدَكَ، وَزَيْدٌ قَامَ أَبُوهُ، وَزَيْدٌ جَارِيَتُهُ ذَاهِبَةٌ",
+      "latin": "",
+      "arti": "Dan khobar juga dibagi menjadi dua yaitu khobar mufrad dan khobar ghairu mufrad. Adapun yang mufrad seperti ucapanmu: زَيْدٌ قَائِمٌ (Zaid itu berdiri). Dan adapun khobar ghairu mufrad itu dibagi menjadi empat bagian: jer dan majrur, dhorof, fi'il bersama dengan failnya, mubtada' bersama khobarnya. Seperti ucapanmu: زَيْدٌ فِي الدَّارِ (Zaid di dalam rumah), زَيْدٌ عِنْدَكَ (Zaid di sampingmu), زَيْدٌ قَامَ أَبُوهُ (Zaid itu telah berdiri bapaknya), زَيْدٌ جَارِيَتُهُ ذَاهِبَةٌ (Zaid itu budaknya lari).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 55,
+      "arab": "وَهِيَ ثَلَاثَةُ أَشْيَاءَ: كَانَ وَأَخَوَاتُهَا، وَإِنَّ وَأَخَوَاتُهَا، وَظَنَّ وَأَخَوَاتُهَا",
+      "latin": "",
+      "arti": "Amil-amil yang masuk pada mubtada' dan khobar itu ada tiga macam: kaana dan saudara-saudaranya, inna dan saudara-saudaranya, dhanna dan saudara-saudaranya.",
+      "subjudul": "Bab Amil-Amil yang Masuk pada Mubtada' dan Khobar"
+    },
+    {
+      "nomor": 56,
+      "arab": "فَأَمَّا كَانَ وَأَخَوَاتُهَا فَإِنَّهَا تَرْفَعُ الِاسْمَ وَتَنْصِبُ الْخَبَرَ، وَهِيَ: كَانَ، وَأَمْسَى، وَأَصْبَحَ، وَأَضْحَى، وَظَلَّ، وَبَاتَ، وَصَارَ، وَلَيْسَ، وَمَا زَالَ، وَمَا انْفَكَّ، وَمَا فَتِئَ، وَمَا بَرِحَ، وَمَا دَامَ، وَمَا تَصَرَّفَ مِنْهَا، نَحْوُ: كَانَ وَيَكُونُ وَكُنْ، وَأَصْبَحَ وَيُصْبِحُ وَأَصْبِحْ، تَقُولُ: كَانَ زَيْدٌ قَائِمًا، وَلَيْسَ عَمْرٌو شَاخِصًا، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Dan adapun kaana dan saudara-saudaranya maka amalnya ialah merafa'kan isimnya dan menashabkan khobarnya. Adapun kaana dan saudara-saudaranya yaitu: kaana, amsa, ashbaha, adha, dholla, baata, shooro, laisa, maa zaala, maa angfakka, maa fati'a, maa bariha, maa daama, dan lafadz yang bisa ditasrif dari madhi kaana, seperti: kaana, yakuunu, kun, ashbaha, yushbihu, ashbih. Seperti engkau berkata: كَانَ زَيْدٌ قَائِمًا, لَيْسَ عَمْرٌو شَاخِصًا, dan lafadz-lafadz yang menyerupai lafadz tersebut.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 57,
+      "arab": "وَأَمَّا إِنَّ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الِاسْمَ وَتَرْفَعُ الْخَبَرَ، وَهِيَ: إِنَّ، وَأَنَّ، وَلَكِنَّ، وَكَأَنَّ، وَلَيْتَ، وَلَعَلَّ، تَقُولُ: إِنَّ زَيْدًا قَائِمٌ، وَلَيْتَ عَمْرًا شَاخِصٌ، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Dan adapun inna dan saudara-saudaranya itu beramal menashabkan isimnya dan merafa'kan khobarnya. Adapun inna dan saudara-saudaranya yaitu: inna, anna, lakinnna, kaanna, laita, la'alla. Seperti engkau berkata: إِنَّ زَيْدًا قَائِمٌ, لَيْتَ عَمْرًا شَاخِصٌ, dan lafadz-lafadz yang menyerupai lafadz tersebut.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 58,
+      "arab": "وَمَعْنَى إِنَّ وَأَنَّ لِلتَّوْكِيدِ، وَلَكِنَّ لِلِاسْتِدْرَاكِ، وَكَأَنَّ لِلتَّشْبِيهِ، وَلَيْتَ لِلتَّمَنِّي، وَلَعَلَّ لِلتَّرَجِّي وَالتَّوَقُّعِ",
+      "latin": "",
+      "arti": "Adapun maknanya inna dan anna itu untuk menguatkan hukum, lakinna maknanya menyusul pembicaraan yang terdahulu, kaanna maknanya menyerupakan, laita maknanya mengharapkan sesuatu yang tidak mungkin terjadi, dan la'alla maknanya mengharapkan suatu yang disenangi dan mungkin terjadi.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 59,
+      "arab": "وَأَمَّا ظَنَنْتُ وَأَخَوَاتُهَا فَإِنَّهَا تَنْصِبُ الْمُبْتَدَأَ وَالْخَبَرَ عَلَى أَنَّهُمَا مَفْعُولَانِ لَهَا، وَهِيَ: ظَنَنْتُ، وَحَسِبْتُ، وَخِلْتُ، وَزَعَمْتُ، وَرَأَيْتُ، وَعَلِمْتُ، وَوَجَدْتُ، وَاتَّخَذْتُ، وَجَعَلْتُ، وَسَمِعْتُ، تَقُولُ: ظَنَنْتُ زَيْدًا مُنْطَلِقًا، وَخِلْتُ عَمْرًا شَاخِصًا، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Adapun dhanna dan saudara-saudaranya amalnya ialah menashabkan mubtada dan khobar yang kedua-duanya menjadi maf'ulnya (maf'ul pertama dan kedua) yaitu (dhonantu, chasibtu, khiltu, za'amtu: menyangka), (raaitu, 'alimtu, wajadtu: meyakinkan), (ittakhodztu, ja'altu, sami'tu: menjadikan). Seperti ucapanmu: ظَنَنْتُ زَيْدًا مُنْطَلِقًا (aku menyangka Zaid itu berpergian), خِلْتُ عَمْرًا شَاخِصًا (aku menyangka Amar itu sendirian).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 60,
+      "arab": "النَّعْتُ تَابِعٌ لِلْمَنْعُوتِ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَتَعْرِيفِهِ، وَتَنْكِيرِهِ، تَقُولُ: قَامَ زَيْدٌ الْعَاقِلُ، وَرَأَيْتُ زَيْدًا الْعَاقِلَ، وَمَرَرْتُ بِزَيْدٍ الْعَاقِلِ",
+      "latin": "",
+      "arti": "Na'at atau sifat ialah lafadz yang mengikuti kepada man'utnya (yang diikuti) pada rafa'nya, nashabnya, jernya, ma'rifatnya, dan nakirahnya. Seperti ucapanmu: قَامَ زَيْدٌ الْعَاقِلُ (Zaid yang berakal telah berdiri), رَأَيْتُ زَيْدًا الْعَاقِلَ (aku melihat Zaid yang berakal), مَرَرْتُ بِزَيْدٍ الْعَاقِلِ (aku telah melewati Zaid yang berakal).",
+      "subjudul": "Bab Na'at"
+    },
+    {
+      "nomor": 61,
+      "arab": "وَحُرُوفُ الْعَطْفِ عَشَرَةٌ، وَهِيَ: الْوَاوُ، وَالْفَاءُ، وَثُمَّ، وَأَوْ، وَأَمْ، وَإِمَّا، وَبَلْ، وَلَا، وَلَكِنْ، وَحَتَّى فِي بَعْضِ الْمَوَاضِعِ",
+      "latin": "",
+      "arti": "Adapun huruf athaf itu ada sepuluh yaitu: wawu, fa', tsumma, au, am, imma, bal, la, lakin, dan hatta pada sebagian tempat.",
+      "subjudul": "Bab 'Athaf"
+    },
+    {
+      "nomor": 62,
+      "arab": "فَإِنْ عَطَفْتَ بِهَا عَلَى مَرْفُوعٍ رَفَعْتَ، أَوْ عَلَى مَنْصُوبٍ نَصَبْتَ، أَوْ عَلَى مَخْفُوضٍ خَفَضْتَ، أَوْ عَلَى مَجْزُومٍ جَزَمْتَ، تَقُولُ: قَامَ زَيْدٌ وَعَمْرٌو، وَرَأَيْتُ زَيْدًا وَعَمْرًا، وَمَرَرْتُ بِزَيْدٍ وَعَمْرٍو، وَزَيْدٌ لَمْ يَقُمْ وَلَمْ يَقْعُدْ",
+      "latin": "",
+      "arti": "Jika kamu mengathafkan kepada lafadz yang dibaca rafa' maka kamu harus merafa'kan ma'thufnya, atau kepada lafadz yang dibaca nashab maka kamu harus menashabkan ma'thufnya, atau kepada lafadz yang dibaca jer maka kamu harus membaca jer ma'thufnya, atau kepada lafadz yang di jazmkan maka kamu harus membaca jazm ma'thufnya pula. Seperti ucapanmu: قَامَ زَيْدٌ وَعَمْرٌو, رَأَيْتُ زَيْدًا وَعَمْرًا, مَرَرْتُ بِزَيْدٍ وَعَمْرٍو, زَيْدٌ لَمْ يَقُمْ وَلَمْ يَقْعُدْ.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 63,
+      "arab": "التَّوْكِيدُ تَابِعٌ لِلْمُؤَكَّدِ فِي رَفْعِهِ، وَنَصْبِهِ، وَخَفْضِهِ، وَتَعْرِيفِهِ",
+      "latin": "",
+      "arti": "Taukid ialah lafadz yang mengikuti pada mu'akkadnya (lafadz yang dikuatkan) pada rafa'nya, nashabnya, jernya, dan ma'rifatnya.",
+      "subjudul": "Bab Taukid"
+    },
+    {
+      "nomor": 64,
+      "arab": "وَيَكُونُ بِأَلْفَاظٍ مَعْلُومَةٍ، وَهِيَ: النَّفْسُ، وَالْعَيْنُ، وَكُلٌّ، وَأَجْمَعُ، وَتَوَابِعُ أَجْمَعَ، وَهِيَ: أَكْتَعُ، وَأَبْتَعُ، وَأَبْصَعُ، تَقُولُ: قَامَ زَيْدٌ نَفْسُهُ، وَرَأَيْتُ الْقَوْمَ كُلَّهُمْ، وَمَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ",
+      "latin": "",
+      "arti": "Taukid itu menggunakan lafadz-lafadz tertentu yaitu: an-nafsu, al-'ainu, kullun, ajma'u, dan lafadz-lafadz mengikuti ajma'u yaitu akta'u, abta'u, dan absha'u yang maknanya sama dengan ajma'u. Seperti ucapanmu: قَامَ زَيْدٌ نَفْسُهُ (Zaid berdiri, dirinya), رَأَيْتُ الْقَوْمَ كُلَّهُمْ (saya melihat kaum seluruhnya), مَرَرْتُ بِالْقَوْمِ أَجْمَعِينَ (saya lewat bertemu dengan kaum semuanya).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 65,
+      "arab": "إِذَا أُبْدِلَ اسْمٌ مِنَ اسْمٍ، أَوْ فِعْلٌ مِنْ فِعْلٍ تَبِعَهُ فِي جَمِيعِ إِعْرَابِهِ",
+      "latin": "",
+      "arti": "Jika dibuat badal (ganti) isim dari isim atau fi'il dari fi'il, maka badal itu harus mengikuti pada mubdal minhunya (yang dibadali) dalam semua i'rabnya.",
+      "subjudul": "Bab Badal"
+    },
+    {
+      "nomor": 66,
+      "arab": "وَهُوَ أَرْبَعَةُ أَقْسَامٍ: بَدَلُ الشَّيْءِ مِنَ الشَّيْءِ، وَبَدَلُ الْبَعْضِ مِنَ الْكُلِّ، وَبَدَلُ الِاشْتِمَالِ، وَبَدَلُ الْغَلَطِ، نَحْوُ قَوْلِكَ: قَامَ زَيْدٌ أَخُوكَ، وَأَكَلْتُ الرَّغِيفَ ثُلُثَهُ، وَنَفَعَنِي زَيْدٌ عِلْمُهُ، وَرَأَيْتُ زَيْدًا الْفَرَسَ، أَرَدْتَ أَنْ تَقُولَ الْفَرَسَ فَغَلِطْتَ فَأَبْدَلْتَ زَيْدًا مِنْهُ",
+      "latin": "",
+      "arti": "Badal itu terbagi menjadi empat bagian yaitu: badal syai' min syai' (badal dari sesuatu yang sama derajatnya), badal ba'dhu min kull (badal sebagian dari seluruhnya), badal isytimal (badal yang terkandung), badal ghalath (badal kesalahan). Seperti ucapanmu: قَامَ زَيْدٌ أَخُوكَ (sudah berdiri Zaid saudaramu), أَكَلْتُ الرَّغِيفَ ثُلُثَهُ (aku makan roti sepertiganya), نَفَعَنِي زَيْدٌ عِلْمُهُ (Zaid telah bermanfaat bagiku ilmunya), رَأَيْتُ زَيْدًا الْفَرَسَ (aku melihat Zaid kuda), padahal kamu bermaksud melihat kuda, bukan Zaid. Maka kamu salah mengucapkan lalu membadali lafadz Zaid itu dengan kuda.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 67,
+      "arab": "الْمَنْصُوبَاتُ خَمْسَةَ عَشَرَ، وَهِيَ: الْمَفْعُولُ بِهِ، وَالْمَصْدَرُ، وَظَرْفُ الزَّمَانِ، وَظَرْفُ الْمَكَانِ، وَالْحَالُ، وَالتَّمْيِيزُ، وَالْمُسْتَثْنَى، وَاسْمُ لَا، وَالْمُنَادَى، وَالْمَفْعُولُ مِنْ أَجْلِهِ، وَالْمَفْعُولُ مَعَهُ، وَخَبَرُ كَانَ وَأَخَوَاتُهَا، وَاسْمُ إِنَّ وَأَخَوَاتُهَا، وَالتَّابِعُ لِلْمَنْصُوبِ، وَهُوَ أَرْبَعَةُ أَشْيَاءَ: النَّعْتُ، وَالْعَطْفُ، وَالتَّوْكِيدُ، وَالْبَدَلُ",
+      "latin": "",
+      "arti": "Isim-isim yang dinashabkan (dibaca nashab) itu ada 15 macam yaitu: maf'ul bih, masdar, dzaraf zaman, dzaraf makan, hal, tamyiz, mustasna, isim la, munada, maf'ul min ajlih, maf'ul ma'ah, khobarnya kaana dan saudara-saudaranya, isimnya inna dan saudara-saudaranya, dan tabi' lil-manshub (lafadz yang mengikuti pada lafadz yang dinashabkan), adapun tabi' itu ada empat macam yaitu na'at, athaf, taukid, dan badal.",
+      "subjudul": "Bab Isim-Isim yang Dinashabkan"
+    },
+    {
+      "nomor": 68,
+      "arab": "وَهُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يَقَعُ بِهِ الْفِعْلُ، نَحْوُ: ضَرَبْتُ زَيْدًا، وَرَكِبْتُ الْفَرَسَ",
+      "latin": "",
+      "arti": "Maf'ul bih ialah isim yang dibaca nashab yang jatuh setelahnya fi'il. Contoh: ضَرَبْتُ زَيْدًا (aku memukul Zaid), رَكِبْتُ الْفَرَسَ (aku naik kuda).",
+      "subjudul": "Bab Maf'ul Bih"
+    },
+    {
+      "nomor": 69,
+      "arab": "وَهُوَ قِسْمَانِ: ظَاهِرٌ وَمُضْمَرٌ",
+      "latin": "",
+      "arti": "Maf'ul bih dibagi menjadi 2 yaitu maf'ul bih isim dhahir dan maf'ul bih isim dhamir.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 70,
+      "arab": "فَالظَّاهِرُ مَا تَقَدَّمَ ذِكْرُهُ، وَالْمُضْمَرُ قِسْمَانِ: مُتَّصِلٌ، وَمُنْفَصِلٌ",
+      "latin": "",
+      "arti": "Adapun yang isim dhahir sudah diterangkan di keterangan yang sudah lewat. Sedangkan maf'ul bih isim dhamir itu dibagi menjadi dua bagian: dhamir muttashil dan dhamir munfashil.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 71,
+      "arab": "فَالْمُتَّصِلُ اثْنَا عَشَرَ، وَهِيَ: ضَرَبَنِي، وَضَرَبَنَا، وَضَرَبَكَ، وَضَرَبَكِ، وَضَرَبَكُمَا، وَضَرَبَكُمْ، وَضَرَبَكُنَّ، وَضَرَبَهُ، وَضَرَبَهَا، وَضَرَبَهُمَا، وَضَرَبَهُمْ، وَضَرَبَهُنَّ",
+      "latin": "",
+      "arti": "Maf'ul bih isim dhamir muttashil itu terbagi menjadi dua belas macam yaitu: ضَرَبَنِي, ضَرَبَنَا, ضَرَبَكَ, ضَرَبَكِ, ضَرَبَكُمَا, ضَرَبَكُمْ, ضَرَبَكُنَّ, ضَرَبَهُ, ضَرَبَهَا, ضَرَبَهُمَا, ضَرَبَهُمْ, ضَرَبَهُنَّ.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 72,
+      "arab": "وَالْمُنْفَصِلُ اثْنَا عَشَرَ، وَهِيَ: إِيَّايَ، وَإِيَّانَا، وَإِيَّاكَ، وَإِيَّاكِ، وَإِيَّاكُمَا، وَإِيَّاكُمْ، وَإِيَّاكُنَّ، وَإِيَّاهُ، وَإِيَّاهَا، وَإِيَّاهُمَا، وَإِيَّاهُمْ، وَإِيَّاهُنَّ",
+      "latin": "",
+      "arti": "Dan yang dhamir munfashil juga terbagi menjadi dua belas macam yaitu: إِيَّايَ, إِيَّانَا, إِيَّاكَ, إِيَّاكِ, إِيَّاكُمَا, إِيَّاكُمْ, إِيَّاكُنَّ, إِيَّاهُ, إِيَّاهَا, إِيَّاهُمَا, إِيَّاهُمْ, إِيَّاهُنَّ.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 73,
+      "arab": "الْمَصْدَرُ: هُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يَجِيءُ ثَالِثًا فِي تَصْرِيفِ الْفِعْلِ، نَحْوُ: ضَرَبَ يَضْرِبُ ضَرْبًا",
+      "latin": "",
+      "arti": "Masdar ialah isim yang dibaca nashab yang datang (berada) ketiga pada tashrifan fi'il. Contoh: ضَرَبَ يَضْرِبُ ضَرْبًا.",
+      "subjudul": "Bab Masdar"
+    },
+    {
+      "nomor": 74,
+      "arab": "وَهُوَ قِسْمَانِ: لَفْظِيٌّ وَمَعْنَوِيٌّ، فَإِنْ وَافَقَ لَفْظُهُ لَفْظَ فِعْلِهِ فَهُوَ لَفْظِيٌّ نَحْوُ: قَتَلْتُهُ قَتْلًا، وَإِنْ وَافَقَ مَعْنَى فِعْلِهِ دُونَ لَفْظِهِ فَهُوَ مَعْنَوِيٌّ، نَحْوُ: جَلَسْتُ قُعُودًا، وَقُمْتُ وُقُوفًا، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Dan masdar dibagi menjadi dua yaitu masdar lafdzi dan masdar ma'nawi. Jika lafadz masdar itu menyerupai lafadz fi'ilnya maka disebut masdar lafdzi. Seperti ucapanmu: قَتَلْتُهُ قَتْلًا (saya telah membunuhnya dengan membunuh yang sebenarnya). Dan jika lafadz masdar itu serupa pada maknanya, tidak sama pada lafadznya, maka disebut masdar ma'nawi. Seperti ucapanmu: جَلَسْتُ قُعُودًا (saya telah duduk dengan duduk yang sebenarnya), قُمْتُ وُقُوفًا (saya telah berdiri dengan berdiri yang sebenarnya), dan lafadz-lafadz yang sama dengan lafadz tersebut.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 75,
+      "arab": "ظَرْفُ الزَّمَانِ هُوَ اسْمُ الزَّمَانِ الْمَنْصُوبُ بِتَقْدِيرِ فِي، نَحْوُ: الْيَوْمَ، وَاللَّيْلَةَ، وَغَدْوَةً، وَبُكْرَةً، وَسَحَرًا، وَغَدًا، وَعَتَمَةً، وَصَبَاحًا، وَمَسَاءً، وَأَبَدًا، وَأَمَدًا، وَحِينًا، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Dzaraf zaman ialah isim zaman yang dibaca nashab yang mengira-ngirakan makna fii (pada/dalam). Contoh: الْيَوْمَ (pada hari ini), اللَّيْلَةَ (pada malam ini), غَدْوَةً (pada waktu pagi), بُكْرَةً (pagi-pagi), سَحَرًا (pada waktu sahur), غَدًا (besok), عَتَمَةً (waktu sore), صَبَاحًا (waktu shubuh), مَسَاءً (pada waktu sore), أَبَدًا (selamanya), أَمَدًا (seselesainya), حِينًا (pada waktu), dan lafadz-lafadz yang menyerupai lafadz tersebut.",
+      "subjudul": "Bab Dzaraf Zaman dan Dzaraf Makan"
+    },
+    {
+      "nomor": 76,
+      "arab": "وَظَرْفُ الْمَكَانِ هُوَ اسْمُ الْمَكَانِ الْمَنْصُوبُ بِتَقْدِيرِ فِي، نَحْوُ: أَمَامَ، وَخَلْفَ، وَقُدَّامَ، وَوَرَاءَ، وَفَوْقَ، وَتَحْتَ، وَعِنْدَ، وَمَعَ، وَإِزَاءَ، وَحِذَاءَ، وَتِلْقَاءَ، وَهُنَا، وَثَمَّ، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Dzaraf makan ialah isim makan yang dibaca nashab yang mengira-ngirakan makna fii (pada/dalam). Contoh: أَمَامَ (di depan), خَلْفَ (di belakang), قُدَّامَ (di depan), وَرَاءَ (di belakang), فَوْقَ (di atas), تَحْتَ (di bawah), عِنْدَ (di samping/dekat), مَعَ (bersama), إِزَاءَ (di depan), حِذَاءَ (di persimpangan), تِلْقَاءَ (persimpangan setentang), هُنَا (di sini), ثَمَّ (di sana), dan lafadz-lafadz yang menyerupai lafadz tersebut.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 77,
+      "arab": "الْحَالُ هُوَ الِاسْمُ الْمَنْصُوبُ الْمُفَسِّرُ لِمَا أَبْهَمَ مِنَ الْهَيْئَاتِ، نَحْوُ قَوْلِكَ: جَاءَ زَيْدٌ رَاكِبًا، وَرَكِبْتُ الْفَرَسَ مُسْرَجًا، وَلَقِيتُ عَبْدَ اللَّهِ رَاكِبًا، وَمَا أَشْبَهَ ذَلِكَ",
+      "latin": "",
+      "arti": "Hal ialah isim yang dibaca nashab yang menerangkan tingkah laku yang samar. Seperti contoh ucapanmu: جَاءَ زَيْدٌ رَاكِبًا (Zaid telah datang dengan menunggang kuda), رَكِبْتُ الْفَرَسَ مُسْرَجًا (aku telah menunggang kuda dengan memakai pelana), لَقِيتُ عَبْدَ اللَّهِ رَاكِبًا (aku bertemu dengan Abdullah sambil menunggang).",
+      "subjudul": "Bab Hal"
+    },
+    {
+      "nomor": 78,
+      "arab": "وَلَا يَكُونُ الْحَالُ إِلَّا نَكِرَةً، وَلَا يَكُونُ إِلَّا بَعْدَ تَمَامِ الْكَلَامِ، وَلَا يَكُونُ صَاحِبُهَا إِلَّا مَعْرِفَةً",
+      "latin": "",
+      "arti": "Hal itu wajib berupa isim nakirah dan tidak ada hal kecuali sesudah sempurnanya kalam/perkataan (yakni tidak terdapat pada pertengahan kalam), dan tidak ada shahibul hal (lafadz yang mempunyai hal) kecuali harus berupa isim ma'rifat.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 79,
+      "arab": "التَّمْيِيزُ هُوَ الِاسْمُ الْمَنْصُوبُ الْمُفَسِّرُ لِمَا أَبْهَمَ مِنَ الذَّوَاتِ، نَحْوُ قَوْلِكَ: تَصَبَّبَ زَيْدٌ عَرَقًا، وَتَفَقَّأَ بَكْرٌ شَحْمًا، وَطَابَ مُحَمَّدٌ نَفْسًا، وَاشْتَرَيْتُ عِشْرِينَ غُلَامًا، وَمَلَكْتُ تِسْعِينَ نَعْجَةً، وَزَيْدٌ أَكْرَمُ مِنْكَ أَبًا، وَأَجْمَلُ مِنْكَ وَجْهًا",
+      "latin": "",
+      "arti": "Tamyiz ialah isim yang dibaca nashab yang berfungsi menjelaskan beberapa perkara (dzat) yang samar. Seperti contoh ucapanmu: تَصَبَّبَ زَيْدٌ عَرَقًا (telah mengalir Zaid, keringatnya), تَفَقَّأَ بَكْرٌ شَحْمًا (telah terpecah-pecah Bakar, lemaknya), طَابَ مُحَمَّدٌ نَفْسًا (telah wangi Muhammad, badannya), اشْتَرَيْتُ عِشْرِينَ غُلَامًا (aku telah membeli dua puluh orang budak), مَلَكْتُ تِسْعِينَ نَعْجَةً (aku memiliki sembilan puluh ekor kambing), زَيْدٌ أَكْرَمُ مِنْكَ أَبًا (Zaid itu lebih mulia dari kamu, bapaknya), أَجْمَلُ مِنْكَ وَجْهًا (dan lebih bagus dari kamu wajahnya).",
+      "subjudul": "Bab Tamyiz"
+    },
+    {
+      "nomor": 80,
+      "arab": "وَلَا يَكُونُ التَّمْيِيزُ إِلَّا نَكِرَةً، وَلَا يَكُونُ إِلَّا بَعْدَ تَمَامِ الْكَلَامِ",
+      "latin": "",
+      "arti": "Dan tidak ada tamyiz kecuali dengan isim nakirah, dan juga tidak ada tamyiz kecuali sesudah sempurnanya kalam/perkataan.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 81,
+      "arab": "وَحُرُوفُ الِاسْتِثْنَاءِ ثَمَانِيَةٌ، وَهِيَ: إِلَّا، وَغَيْرُ، وَسِوًى، وَسُوًى، وَسَوَاءٌ، وَخَلَا، وَعَدَا، وَحَاشَا",
+      "latin": "",
+      "arti": "Huruf ististna' ada 8 yaitu: illa, ghairu, siwan, suwan, sawa'un, khala, 'ada, hasya.",
+      "subjudul": "Bab Ististna'"
+    },
+    {
+      "nomor": 82,
+      "arab": "فَالْمُسْتَثْنَى بِإِلَّا يُنْصَبُ إِذَا كَانَ الْكَلَامُ تَامًّا مُوجَبًا، نَحْوُ: قَامَ الْقَوْمُ إِلَّا زَيْدًا، وَخَرَجَ النَّاسُ إِلَّا عَمْرًا",
+      "latin": "",
+      "arti": "Adapun mustasna dengan illa itu harus dibaca nashab apabila keadaan kalamnya tam mujab (sempurna). Contoh: قَامَ الْقَوْمُ إِلَّا زَيْدًا (kaum telah berdiri kecuali Zaid), خَرَجَ النَّاسُ إِلَّا عَمْرًا (manusia telah keluar kecuali Amar).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 83,
+      "arab": "وَإِنْ كَانَ الْكَلَامُ مَنْفِيًّا تَامًّا جَازَ فِيهِ الْبَدَلُ وَالنَّصْبُ عَلَى الِاسْتِثْنَاءِ، نَحْوُ: مَا قَامَ الْقَوْمُ إِلَّا زَيْدًا وَإِلَّا زَيْدٌ",
+      "latin": "",
+      "arti": "Kalau kalamnya tam manfi (sempurna tapi dinafikan), maka mustasnanya boleh badal dan boleh dibaca nashab karena ististna'. Contoh: مَا قَامَ الْقَوْمُ إِلَّا زَيْدًا وَإِلَّا زَيْدٌ (kaum tidak berdiri kecuali Zaid).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 84,
+      "arab": "وَإِنْ كَانَ الْكَلَامُ نَاقِصًا كَانَ عَلَى حَسَبِ الْعَوَامِلِ، نَحْوُ: مَا قَامَ إِلَّا زَيْدٌ، وَمَا ضَرَبْتُ إِلَّا زَيْدًا، وَمَا مَرَرْتُ إِلَّا بِزَيْدٍ",
+      "latin": "",
+      "arti": "Jika kalamnya itu naqis (kurang), yakni tidak ada mustasna minhunya, maka i'rab mustasnanya tergantung pada amil yang mendahuluinya. Contoh: مَا قَامَ إِلَّا زَيْدٌ (tiada yang berdiri kecuali Zaid), مَا ضَرَبْتُ إِلَّا زَيْدًا (aku tidak memukul kecuali pada Zaid), مَا مَرَرْتُ إِلَّا بِزَيْدٍ (aku tidak bertemu kecuali dengan Zaid).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 85,
+      "arab": "وَالْمُسْتَثْنَى بِغَيْرِ وَسِوًى وَسُوًى، وَسَوَاءٍ مَجْرُورٌ لَا غَيْرُ",
+      "latin": "",
+      "arti": "Adapun mustasna dengan lafadz ghairu, siwan, suwan, sawa'in, maka harus dibaca jer.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 86,
+      "arab": "وَالْمُسْتَثْنَى بِخَلَا، وَعَدَا، وَحَاشَا، يَجُوزُ نَصْبُهُ وَجَرُّهُ، نَحْوُ: قَامَ الْقَوْمُ خَلَا زَيْدًا وَزَيْدٍ، وَعَدَا عَمْرًا وَعَمْرٍو، وَحَاشَا بَكْرًا وَبَكْرٍ",
+      "latin": "",
+      "arti": "Adapun mustasna dengan lafadz 'ada, hasya, khala, boleh dibaca nashab dan boleh dibaca jer. Contoh: قَامَ الْقَوْمُ خَلَا زَيْدًا وَزَيْدٍ, عَدَا عَمْرًا وَعَمْرٍو, حَاشَا بَكْرًا وَبَكْرٍ (kaum berdiri selain Zaid).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 87,
+      "arab": "اعْلَمْ أَنَّ لَا تَنْصِبُ النَّكِرَاتِ بِغَيْرِ تَنْوِينٍ إِذَا بَاشَرَتِ النَّكِرَةَ وَلَمْ تَتَكَرَّرْ لَا، نَحْوُ: لَا رَجُلَ فِي الدَّارِ",
+      "latin": "",
+      "arti": "Ketahuilah! Sesungguhnya laa nafi itu bisa menashabkan isim nakirah tanpa tanwin, dengan syarat isim nakirahnya muttashil (sambung/bertemu tanpa ada pemisah) dan lafadz laa tidak berulang. Contoh: لَا رَجُلَ فِي الدَّارِ (tidak ada seorang laki-laki di rumah).",
+      "subjudul": "Bab Laa"
+    },
+    {
+      "nomor": 88,
+      "arab": "فَإِنْ لَمْ تُبَاشِرْهَا وَجَبَ الرَّفْعُ وَوَجَبَ تِكْرَارُ لَا، نَحْوُ: لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ",
+      "latin": "",
+      "arti": "Jika laa tidak bertemu dengan isim nakirah, maka isim nakirahnya wajib dibaca rafa' dan laa-nya wajib berulang-ulang. Contoh: لَا فِي الدَّارِ رَجُلٌ وَلَا امْرَأَةٌ (di rumah tidak ada seorang laki-laki dan tidak ada seorang perempuan).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 89,
+      "arab": "فَإِنْ تَكَرَّرَتْ جَازَ إِعْمَالُهَا وَإِلْغَاؤُهَا، فَإِنْ شِئْتَ قُلْتَ: لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ، وَإِنْ شِئْتَ قُلْتَ: لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ",
+      "latin": "",
+      "arti": "Jika laa berulang-ulang, maka hukum laa boleh beramal (yaitu menashabkan isimnya) dan boleh tidak beramal. Dan jika menghendaki, maka kamu boleh mengatakan: لَا رَجُلَ فِي الدَّارِ وَلَا امْرَأَةَ, لَا رَجُلٌ فِي الدَّارِ وَلَا امْرَأَةٌ.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 90,
+      "arab": "الْمُنَادَى خَمْسَةُ أَنْوَاعٍ: الْمُفْرَدُ الْعَلَمُ، وَالنَّكِرَةُ الْمَقْصُودَةُ، وَالنَّكِرَةُ غَيْرُ الْمَقْصُودَةِ، وَالْمُضَافُ، وَالْمُشَبَّهُ بِالْمُضَافِ",
+      "latin": "",
+      "arti": "Munada itu ada lima macam: munada mufrad alam, nakirah maqsudah, nakirah ghairu maqsudah, mudhaf, dan syibeh mudhaf (serupa dengan mudhaf).",
+      "subjudul": "Bab Munada"
+    },
+    {
+      "nomor": 91,
+      "arab": "فَأَمَّا الْمُفْرَدُ الْعَلَمُ وَالنَّكِرَةُ الْمَقْصُودَةُ فَيُبْنَيَانِ عَلَى الضَّمِّ مِنْ غَيْرِ تَنْوِينٍ، نَحْوُ: يَا زَيْدُ وَيَا رَجُلُ",
+      "latin": "",
+      "arti": "Adapun munada mufrad alam dan nakirah maqsudah, maka keduanya dimabnikan dhammah, yakni tidak memakai tanwin. Contoh: يَا زَيْدُ وَيَا رَجُلُ.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 92,
+      "arab": "وَالثَّلَاثَةُ الْبَاقِيَةُ مَنْصُوبَةٌ لَا غَيْرُ",
+      "latin": "",
+      "arti": "Adapun yang tiga macam lagi (nakirah ghairu maqsudah, mudhaf dan serupa mudhaf) maka harus dinashabkan.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 93,
+      "arab": "وَهُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يُذْكَرُ بَيَانًا لِسَبَبِ وُقُوعِ الْفِعْلِ، نَحْوُ قَوْلِكَ: قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو، وَقَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ",
+      "latin": "",
+      "arti": "Maf'ul min ajlih ialah isim yang dibaca nashab yang berfungsi untuk menjelaskan sebab jatuhnya suatu pekerjaan. Seperti ucapanmu: قَامَ زَيْدٌ إِجْلَالًا لِعَمْرٍو (Zaid telah berdiri karena menghormati Amar), قَصَدْتُكَ ابْتِغَاءَ مَعْرُوفِكَ (aku sengaja datang kepadamu karena aku berharap kebaikanmu).",
+      "subjudul": "Bab Maf'ul Li'ajlih"
+    },
+    {
+      "nomor": 94,
+      "arab": "وَهُوَ الِاسْمُ الْمَنْصُوبُ الَّذِي يُذْكَرُ لِبَيَانِ مَنْ فُعِلَ مَعَهُ الْفِعْلُ، نَحْوُ قَوْلِكَ: جَاءَ الْأَمِيرُ وَالْجَيْشَ، وَاسْتَوَى الْمَاءُ وَالْخَشَبَةَ",
+      "latin": "",
+      "arti": "Maf'ul ma'ah ialah isim yang dibaca nashab yang disebutkan untuk menjelaskan perkara yang disertai perkara lain. Seperti ucapanmu: جَاءَ الْأَمِيرُ وَالْجَيْشَ (telah datang seorang panglima beserta pasukannya), اسْتَوَى الْمَاءُ وَالْخَشَبَةَ (telah rata air dengan kayu).",
+      "subjudul": "Bab Maf'ul Ma'ah"
+    },
+    {
+      "nomor": 95,
+      "arab": "وَأَمَّا خَبَرُ كَانَ وَأَخَوَاتُهَا، وَاسْمُ إِنَّ وَأَخَوَاتُهَا، فَقَدْ تَقَدَّمَ ذِكْرُهُمَا فِي الْمَرْفُوعَاتِ، وَكَذَلِكَ التَّوَابِعُ فَقَدْ تَقَدَّمَتْ هُنَاكَ",
+      "latin": "",
+      "arti": "Adapun khobarnya kaana dan saudara-saudaranya, dan isimnya inna dan saudara-saudaranya telah diterangkan pada bab isim-isim yang dirafa'kan, demikian pula lafadz-lafadz yang mengikuti (na'at, athaf, taukid, badal) yang semuanya telah diterangkan di bab-bab terdahulu.",
+      "subjudul": ""
+    },
+    {
+      "nomor": 96,
+      "arab": "الْمَخْفُوضَاتُ ثَلَاثَةُ أَقْسَامٍ: مَخْفُوضٌ بِالْحَرْفِ، وَمَخْفُوضٌ بِالْإِضَافَةِ، وَتَابِعٌ لِلْمَخْفُوضِ",
+      "latin": "",
+      "arti": "Adapun isim yang dijerkan itu ada tiga macam: ada yang dijerkan dengan huruf jer, ada yang dijerkan sebab idhafah, dan ada yang dijerkan dengan mengikuti kepada lafadz yang dijerkan (na'at, athaf, taukid, badal).",
+      "subjudul": "Bab Isim-Isim yang Dijarkan"
+    },
+    {
+      "nomor": 97,
+      "arab": "فَأَمَّا الْمَخْفُوضُ بِالْحَرْفِ، فَهُوَ مَا يُخْفَضُ بِمِنْ، وَإِلَى، وَعَنْ، وَعَلَى، وَفِي، وَرُبَّ، وَالْبَاءِ، وَالْكَافِ، وَاللَّامِ، وَبِحُرُوفِ الْقَسَمِ، وَهِيَ: الْوَاوُ، وَالْبَاءُ، وَالتَّاءُ، وَبِمُذْ، وَمُنْذُ",
+      "latin": "",
+      "arti": "Adapun yang dijerkan dengan huruf, yaitu dijerkan dengan min, ila, 'an, 'ala, fi, rubba, ba', kaf, lam, dan huruf-huruf qasam (wawu, ba', ta', mudz, dan mundzu).",
+      "subjudul": ""
+    },
+    {
+      "nomor": 98,
+      "arab": "وَأَمَّا مَا يُخْفَضُ بِالْإِضَافَةِ، فَنَحْوُ قَوْلِكَ: غُلَامُ زَيْدٍ، وَهُوَ عَلَى قِسْمَيْنِ: مَا يُقَدَّرُ بِاللَّامِ، وَمَا يُقَدَّرُ بِمِنْ، فَالَّذِي يُقَدَّرُ بِاللَّامِ، نَحْوُ: غُلَامُ زَيْدٍ، وَالَّذِي يُقَدَّرُ بِمِنْ، نَحْوُ: ثَوْبُ خَزٍّ، وَبَابُ سَاجٍ، وَخَاتَمُ حَدِيدٍ",
+      "latin": "",
+      "arti": "Adapun yang dijerkan dengan idhafah, seperti ucapanmu: غُلَامُ زَيْدٍ, dan idhafah itu dibagi menjadi dua bagian: yang mengira-ngirakan makna lam dan mengira-ngirakan makna min. Adapun yang mengira-ngirakan makna lam, seperti contoh: غُلَامُ زَيْدٍ (budak punyanya Zaid). Dan yang mengira-ngirakan makna min, seperti contoh: ثَوْبُ خَزٍّ (baju dari sutera), بَابُ سَاجٍ (pintu dari kayu), خَاتَمُ حَدِيدٍ (cincin dari besi), dan lafadz-lafadz yang menyerupai lafadz tersebut.",
+      "subjudul": ""
+    }
+  ]
+}
