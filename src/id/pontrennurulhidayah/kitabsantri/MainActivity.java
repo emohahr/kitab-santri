@@ -27,6 +27,12 @@ public class MainActivity extends Activity {
 
   int dp(float v){return (int)(v*getResources().getDisplayMetrics().density+0.5f);}
   int sp(float v){return (int)(v*getResources().getDisplayMetrics().scaledDensity+0.5f);}
+  // Versi selalu dibaca dari APK terpasang, tidak ditulis manual,
+  // supaya label Tentang tidak pernah beda dengan Info aplikasi.
+  String versiApp(){
+    try{ return getPackageManager().getPackageInfo(getPackageName(),0).versionName; }
+    catch(Exception e){ return ""; }
+  }
 
   protected void onCreate(Bundle b){
     super.onCreate(b);
@@ -827,7 +833,7 @@ public class MainActivity extends Activity {
     logo.setBackground(roundStroke(WHITE,999,GOLD)); logo.setPadding(dp(6),dp(6),dp(6),dp(6));
     kepala.addView(logo,lp(dp(104),dp(104)));
     kepala.addView(tv("Kitab Santri",24,WHITE,true),lpM(-2,-2,0,10,0,2));
-    kepala.addView(tv("Pontren Nurul Hidayah  ·  Versi 1.2.7",12,0xFFD8E8DC,false));
+    kepala.addView(tv("Pontren Nurul Hidayah  ·  Versi "+versiApp(),12,0xFFD8E8DC,false));
     page.addView(kepala);
     LinearLayout body=col(); pad(body,20,16,20,20);
     body.addView(tentangKartu("\u25CE",0xFFDDEBE7,GREEN,"Tujuan Aplikasi",
@@ -908,7 +914,7 @@ public class MainActivity extends Activity {
     upd.setBackground(round(GREEN,14)); pad(upd,16,14,16,14);
     upd.setOnClickListener(v->{ Updater.done=false; Updater.check(this); Toast.makeText(this,"Memeriksa pembaruan…",Toast.LENGTH_SHORT).show(); });
     body.addView(upd,lpM(-1,-2,0,6,0,0));
-    body.addView(tv("Kitab Santri v1.2.7 · Pontren Nurul Hidayah",12,SOFT,false),lpM(-2,-2,0,16,0,0));
+    body.addView(tv("Kitab Santri v"+versiApp()+" · Pontren Nurul Hidayah",12,SOFT,false),lpM(-2,-2,0,16,0,0));
     page.addView(scroll(body),lp(-1,0)); ((LinearLayout.LayoutParams)page.getChildAt(1).getLayoutParams()).weight=1;
     setScreen("pengaturan",page,true);
   }

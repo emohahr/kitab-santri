@@ -2,22 +2,22 @@
 
 Aplikasi Android Kitab Santri Pontren Nurul Hidayah (`id.pontrennurulhidayah.kitabsantri`).
 
-**Versi terbaru: v1.2.8** (versionCode 32)
+**Versi terbaru: v1.2.9** (versionCode 33)
 
 Pengembang: Muhammad Royyan.
 
 ## Unduh APK
 
-APK ada di bagian **Assets** pada [Release v1.2.8](https://github.com/emohahr/kitab-santri/releases/tag/v1.2.8), atau unduh langsung:
+APK ada di bagian **Assets** pada [Release v1.2.9](https://github.com/emohahr/kitab-santri/releases/tag/v1.2.9), atau unduh langsung:
 
-[KitabSantri-NurulHidayah-v1.2.8.apk](https://github.com/emohahr/kitab-santri/releases/download/v1.2.8/KitabSantri-NurulHidayah-v1.2.8.apk)
+[KitabSantri-NurulHidayah-v1.2.9.apk](https://github.com/emohahr/kitab-santri/releases/download/v1.2.9/KitabSantri-NurulHidayah-v1.2.9.apk)
 
 - Ukuran: 5.067.019 byte
-- SHA-256: `13f269ae617a77c8fa3aa3c1868ab6713008e52308b1af3d9d63d51d6a7962ef`
+- SHA-256: `28d0dd0119be81a478146854b6fef7af58db1546850d93b6a1fea308cf7f476d`
 
 ## Assets
 
-- **APK**: `KitabSantri-NurulHidayah-v1.2.8.apk` di Assets Release v1.2.8 (tautan di atas).
+- **APK**: `KitabSantri-NurulHidayah-v1.2.9.apk` di Assets Release v1.2.9 (tautan di atas).
 - **Source code (arsip)**: `Source code (zip)` dan `Source code (tar.gz)` di Assets Release yang sama.
 - **Source code (repo)**: `src/` (termasuk `MushafView.java`), `assets/kitab/*.json`, `AndroidManifest.xml`, `build.sh`, `res/values/styles.xml`. Lihat juga [`assets/README.md`](assets/README.md).
 
