@@ -1,6 +1,8 @@
 # Kitab Santri
 
-Aplikasi Android Kitab Santri Pontren Nurul Hidayah (`id.pontrennurulhidayah.kitabsantri`), versi **1.2.8** (versionCode 32).
+Aplikasi Android Kitab Santri Pontren Nurul Hidayah (`id.pontrennurulhidayah.kitabsantri`).
+
+**Versi terbaru: v1.2.8** (versionCode 32)
 
 Pengembang: Muhammad Royyan.
 
